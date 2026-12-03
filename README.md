@@ -10,7 +10,7 @@
 > An easily internationalizable, accessible, mobile-friendly datepicker library for the web, build
 > with styled-components.
 
-## N.B. this project is looking for a new maintainer. I do not have time to maintain it unfortunately. If anyone would like to take it over please file and issue saying you'd like to take it
+## N.B. this project is now a public archive. I don't recommend you use it, or any other code from github for that matter, I've not deleted it just in case that's disruptive to people but if you want a datepicker I strongly suggest you write your own, using AI.
 over and I will transfer it to you.
 
 ![example](./docs/datepicker.gif)
